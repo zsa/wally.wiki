@@ -12,9 +12,9 @@ Wally's GUI requires three dependencies to run properly: `gtk3`, `webkit2gtk` an
 If you plan to use the CLI version only, then only `libusb` is required.
 
 ### 1.1 Arch and its derivatives (Manjaro, Antergos, ...)
-Note: There is an [Aur Package](https://aur.archlinux.org/packages/zsa-wally/) available now, courtesy of @synaptiko
+There is a package in [Arch's community repository](https://archlinux.org/packages/community/x86_64/zsa-wally/)
 ```bash
-sudo pacman -S gtk3 webkit2gtk libusb
+sudo pacman -S zsa-wally 
 ```
 
 ### 1.2 Debian and its derivatives (Ubuntu, Kali, Mint, ...)
