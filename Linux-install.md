@@ -19,7 +19,7 @@ sudo pacman -S zsa-wally
 
 ### 1.2 Debian and its derivatives (Ubuntu, Kali, Mint, ...)
 ```bash
-sudo apt install libusb-dev
+sudo apt install libusb-1.0-0-dev
 ```
 
 ### 1.3 Red Hat / Fedora and its derivatives (Centos, Scientific Linux, ...)
