@@ -32,9 +32,9 @@ _Note: Feel free to open a PR with an update to the docs if you would like your 
 ## 2. Create a udev rule file
 While low-level device communication is handled by the kernel, device-related events are managed in userspace by `udevd`. Custom `.rules` files can be defined in order to get access to those events without elevated privileges.
 
-In `/etc/udev/rules.d/` create a file named `50-wally.rules`:
+In `/etc/udev/rules.d/` create a file named `50-zsa.rules`:
 ```bash
-sudo touch /etc/udev/rules.d/50-wally.rules
+sudo touch /etc/udev/rules.d/50-zsa.rules
 ```
 
 And paste the following configuration inside:
