@@ -27,7 +27,6 @@ sudo apt install libusb-1.0-0-dev
 sudo yum install gtk3 webkit2gtk3 libusb
 ```
 
-_Note: Feel free to open a PR with an update to the docs if you would like your distro listed above._
 
 ## 2. Create a udev rule file
 While low-level device communication is handled by the kernel, device-related events are managed in userspace by `udevd`. Custom `.rules` files can be defined in order to get access to those events without elevated privileges.
