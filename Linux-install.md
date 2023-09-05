@@ -2,13 +2,13 @@ In order to use Keymapp or Wally and flash your board on Linux, you need to:
 
 1. Install the required dependencies.
 2. Add a udev rule file to your distro.
-3. Download the Wally binary.
+3. Download the Keymapp or Wally binary.
 
 ## 1. Install the required dependencies.
 
 Note some distributions might already have these dependencies installed (ex: Ubuntu)
 
-Wally's GUI requires three dependencies to run properly: `gtk3`, `webkit2gtk` and `libusb`.
+Keymapp/Wally's GUI requires three dependencies to run properly: `gtk3`, `webkit2gtk` and `libusb`.
 If you plan to use the CLI version only, then only `libusb` is required.
 
 ### 1.1 Arch and its derivatives (Manjaro, Antergos, ...)
@@ -74,8 +74,12 @@ $> sudo usermod -aG plugdev $USER
 ```
 Make sure to logout once after that.  If that doesn't do the trick, fully reboot your machine and try again.
 
-## 3. Download the Wally binary and run it
+## 3. Download the latest binary and run it
 
-Download the [latest linux version available from here](https://configure.ergodox-ez.com/wally/linux), make it executable (`chmod +x wally`) and execute it.
+Download the [latest Keymapp linux version available from here](https://oryx.nyc3.cdn.digitaloceanspaces.com/keymapp/keymapp-latest.tar.gz), make it executable (`chmod +x wally`) and execute it.
+
+or
+
+Download the [latest Wally linux version available from here](https://configure.ergodox-ez.com/wally/linux), make it executable (`chmod +x wally`) and execute it.
 
 Ran into an issue while following this guide? Feel free to [contact us](mailto:contact@ergodox-ez.com) and we'll help!
