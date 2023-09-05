@@ -1,4 +1,4 @@
-In order to use Wally and flash your board on Linux, you need to:
+In order to use Keymapp or Wally and flash your board on Linux, you need to:
 
 1. Install the required dependencies.
 2. Add a udev rule file to your distro.
@@ -58,8 +58,10 @@ ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="04[789A]?", ENV{MTP_NO_PROBE}="1"
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="04[789ABCD]?", MODE:="0666"
 KERNEL=="ttyACM*", ATTRS{idVendor}=="16c0", ATTRS{idProduct}=="04[789B]?", MODE:="0666"
 
-# Wally Flashing rules for the Moonlander and Planck EZ
+# Keymapp / Wally Flashing rules for the Moonlander and Planck EZ
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="0483", ATTRS{idProduct}=="df11", MODE:="0666", SYMLINK+="stm32_dfu"
+# Keymapp Flashing rules for the Voyager
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="3297", MODE:="0666", SYMLINK+="ignition_dfu"
 ```
 
 _Note: The snippet above defines rules for all ZSA's keyboards. Feel free to only copy the block relevant to you._
