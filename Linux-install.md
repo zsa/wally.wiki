@@ -76,7 +76,7 @@ Make sure to logout once after that.  If that doesn't do the trick, fully reboot
 
 ## 3. Download the latest binary and run it
 
-Download the [latest Keymapp linux version available from here](https://oryx.nyc3.cdn.digitaloceanspaces.com/keymapp/keymapp-latest.tar.gz), make it executable (`chmod +x wally`) and execute it.
+Download the [latest Keymapp linux version available from here](https://oryx.nyc3.cdn.digitaloceanspaces.com/keymapp/keymapp-latest.tar.gz), make it executable (`chmod +x keymapp`) and execute it.
 
 or
 
