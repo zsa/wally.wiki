@@ -8,8 +8,15 @@ In order to use Keymapp or Wally and flash your board on Linux, you need to:
 
 Note some distributions might already have these dependencies installed (ex: Ubuntu)
 
-Keymapp/Wally's GUI requires three dependencies to run properly: `gtk3`, `webkit2gtk` and `libusb`.
+Keymapp/Wally's GUI requires three dependencies to run properly: `gtk3`, `libwebkit2gtk` and `libusb`.
 If you plan to use the CLI version only, then only `libusb` is required.
+
+### **Important**: 
+1. Starting from Keymapp 1.2.0, the libwebkit2gtk dependencies requires version 4.1 instead of 4.0.
+2. If you are using a browser using a snap packaged, make sure it has access to usb devices:
+```bash
+snap connect chromium:raw-usb
+```
 
 ### 1.1 Arch and its derivatives (Manjaro, Antergos, ...)
 ```bash
