@@ -20,7 +20,7 @@ snap connect chromium:raw-usb
 
 ### 1.1 Arch and its derivatives (Manjaro, Antergos, ...)
 ```bash
-sudo pacman -S libusb webkit2gtk gtk3
+sudo pacman -S libusb webkit2gtk-4.1 gtk3
 ```
 
 ### 1.2 Debian and its derivatives (Ubuntu, Kali, Mint, ...)
@@ -30,7 +30,7 @@ sudo apt install libwebkit2gtk-4.1-0 libgtk-3-0 libusb-1.0-0
 
 ### 1.3 Red Hat / Fedora and its derivatives (Centos, Scientific Linux, ...)
 ```bash
-sudo yum install gtk3 webkit2gtk3 libusb
+sudo yum install gtk3 webkit2gtk4.1 libusb
 ```
 
 
