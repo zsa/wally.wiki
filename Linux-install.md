@@ -1,8 +1,8 @@
-In order to use Keymapp or Wally and flash your board on Linux, you need to:
+In order to use Keymapp or Wally (deprecated) and flash your board on Linux, you need to:
 
 1. Install the required dependencies.
 2. Add a udev rule file to your distro.
-3. Download the Keymapp or Wally binary.
+3. Download the Keymapp or Wally (deprecated) binary.
 
 ## 1. Install the required dependencies.
 
@@ -88,6 +88,6 @@ Download the [latest Keymapp linux version available from here](https://oryx.nyc
 
 or
 
-Download the [latest Wally linux version available from here](https://configure.ergodox-ez.com/wally/linux), make it executable (`chmod +x wally`) and execute it.
+Download the [latest Wally linux version available from here](https://configure.ergodox-ez.com/wally/linux), make it executable (`chmod +x wally`) and execute it. Please note Wally is deprecated and will not work for newer keyboards.
 
 Ran into an issue while following this guide? Feel free to [contact us](mailto:contact@ergodox-ez.com) and we'll help!
